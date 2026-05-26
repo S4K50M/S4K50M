@@ -4,7 +4,7 @@
 
 <p align="center">
   
-> *"Half my projects start as jokes and somehow become real."*
+> *"Built with curiosity, caffeine and questionable decisions."*
 
 </p>
 
@@ -23,11 +23,12 @@ Hackathons, side quests and overengineering everything
 ```
 
 ---
+<img src="https://capsule-render.vercel.app/api?type=rect&color=00F7FF&height=2&section=header"/>
 
 ## ⚡ About Me
 
 - 🎓 Microelectronics & VLSI @ IIT Mandi
-- 🤖 Exploring GenAI, AI-ML, NLP, Full Stack & Anything I get curious about 
+- 🤖 Exploring GenAI, NLP, CV & random tech rabbit holes 
 - 🌙 Most productive after midnight with Spotify on
 - 🧠 Built projects using YOLOv8, Gemini API, Flask, OpenCV & random bursts of motivation
 - 🎮 Competitive coding, hackathons and building chaotic side projects
