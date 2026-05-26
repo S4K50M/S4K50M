@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=42&pause=1200&color=00F7FF&center=true&vCenter=true&width=1000&height=120&lines=%3E+S4K50M+%3E;%3E+Saksham+%3E;" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=42&pause=900&color=00F7FF&center=true&vCenter=true&width=1000&height=120&lines=%3E+S4K50M+%3E;%3E+Saksham+%3E;" />
 </p>
 
 <p align="center">
@@ -45,13 +45,7 @@ Hackathons, side quests and overengineering everything
 ## 📊 GitHub
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=S4K50M&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&rank_icon=github" />
-
   <img width="49%" src="https://github-readme-streak-stats-eight.vercel.app/?user=S4K50M&theme=tokyonight&hide_border=true&background=0D1117" />
-</p>
-
-<p align="center">
-  <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=S4K50M&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
 </p>
 
 ---
@@ -75,15 +69,3 @@ Hackathons, side quests and overengineering everything
 </p>
 
 ---
-
-## 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=S4K50M&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=S4K50M&label=Profile+Views&color=blueviolet&style=flat" />
-</p>
